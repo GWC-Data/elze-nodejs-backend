@@ -105,4 +105,3 @@ function accountActivation({
 
 export { accountActivation };
 export type { AccountActivationInput };
-
